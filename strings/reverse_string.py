@@ -1,7 +1,6 @@
 # Reverse a string
 
-name = "ranjith"
-s = ""
+name = "AMAR"
 
-
+print(name[::-1])
 
